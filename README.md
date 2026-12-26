@@ -81,6 +81,14 @@ If you find this project useful for your work, please consider citing the follow
 }
 ```
 
+## Contributors
+
+- Youssef Shaaban
+- Ahmed Osama ([@FrozenWanderer](https://github.com/FrozenWanderer))
+- Hussien Tarek
+- Moataz Habib
+- Shahd Mohamed
+
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
